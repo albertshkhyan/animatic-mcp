@@ -1,0 +1,8 @@
+node_modules/
+dist/
+workspace/*
+!workspace/.gitkeep
+test-results/
+playwright-report/
+.DS_Store
+*.log

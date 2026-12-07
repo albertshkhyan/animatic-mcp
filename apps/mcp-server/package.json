@@ -1,0 +1,22 @@
+{
+  "name": "@animatic/mcp-server",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "animatic-mcp": "src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@animatic/core": "0.1.0",
+    "zod": "^4.6.7",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.65.2",
+    "@modelcontextprotocol/server": "^2.4.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0"
+  }
+}

@@ -1,0 +1,3212 @@
+{
+  "format": "animatic.character/1",
+  "id": "albert",
+  "name": "Albert",
+  "width": 400,
+  "height": 520,
+  "bones": [
+    {
+      "id": "root",
+      "parent": null,
+      "pivot": [
+        200,
+        520
+      ]
+    },
+    {
+      "id": "torso",
+      "parent": "root",
+      "pivot": [
+        200,
+        500
+      ]
+    },
+    {
+      "id": "neck",
+      "parent": "torso",
+      "pivot": [
+        200,
+        262
+      ]
+    },
+    {
+      "id": "head",
+      "parent": "neck",
+      "pivot": [
+        200,
+        245
+      ],
+      "tip": [
+        200,
+        74
+      ],
+      "minRotation": -18,
+      "maxRotation": 18
+    },
+    {
+      "id": "hair",
+      "parent": "head",
+      "pivot": [
+        200,
+        90
+      ]
+    },
+    {
+      "id": "eye_r",
+      "parent": "head",
+      "pivot": [
+        160,
+        166
+      ],
+      "scaleRange": [
+        0,
+        1.3
+      ]
+    },
+    {
+      "id": "eye_l",
+      "parent": "head",
+      "pivot": [
+        240,
+        166
+      ],
+      "scaleRange": [
+        0,
+        1.3
+      ]
+    },
+    {
+      "id": "pupil_r",
+      "parent": "eye_r",
+      "pivot": [
+        160,
+        167
+      ]
+    },
+    {
+      "id": "pupil_l",
+      "parent": "eye_l",
+      "pivot": [
+        240,
+        167
+      ]
+    },
+    {
+      "id": "brow_r",
+      "parent": "head",
+      "pivot": [
+        160,
+        120
+      ]
+    },
+    {
+      "id": "brow_l",
+      "parent": "head",
+      "pivot": [
+        240,
+        120
+      ]
+    },
+    {
+      "id": "upper_arm_r",
+      "parent": "torso",
+      "pivot": [
+        128,
+        300
+      ]
+    },
+    {
+      "id": "forearm_r",
+      "parent": "upper_arm_r",
+      "pivot": [
+        116,
+        388
+      ],
+      "minRotation": -10,
+      "maxRotation": 150
+    },
+    {
+      "id": "hand_r",
+      "parent": "forearm_r",
+      "pivot": [
+        110,
+        462
+      ],
+      "tip": [
+        108,
+        504
+      ]
+    },
+    {
+      "id": "upper_arm_l",
+      "parent": "torso",
+      "pivot": [
+        272,
+        300
+      ]
+    },
+    {
+      "id": "forearm_l",
+      "parent": "upper_arm_l",
+      "pivot": [
+        284,
+        388
+      ],
+      "minRotation": -150,
+      "maxRotation": 10
+    },
+    {
+      "id": "hand_l",
+      "parent": "forearm_l",
+      "pivot": [
+        290,
+        462
+      ],
+      "tip": [
+        292,
+        504
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "id": "hair_back",
+      "bone": "head",
+      "z": 0,
+      "attachments": {
+        "default": {
+          "src": "layers/hair_back.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "hair_back"
+    },
+    {
+      "id": "neck",
+      "bone": "neck",
+      "z": 1,
+      "attachments": {
+        "default": {
+          "src": "layers/neck.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "neck"
+    },
+    {
+      "id": "torso",
+      "bone": "torso",
+      "z": 2,
+      "attachments": {
+        "default": {
+          "src": "layers/torso.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "torso"
+    },
+    {
+      "id": "upper_arm_l",
+      "bone": "upper_arm_l",
+      "z": 3,
+      "attachments": {
+        "default": {
+          "src": "layers/upper_arm_l.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "upper_arm_left"
+    },
+    {
+      "id": "forearm_l",
+      "bone": "forearm_l",
+      "z": 4,
+      "attachments": {
+        "default": {
+          "src": "layers/forearm_l.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "forearm_left"
+    },
+    {
+      "id": "hand_l",
+      "bone": "hand_l",
+      "z": 5,
+      "attachments": {
+        "open": {
+          "src": "layers/hand_l_open.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "point": {
+          "src": "layers/hand_l_point.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "fist": {
+          "src": "layers/hand_l_fist.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "open",
+      "role": "hand_left"
+    },
+    {
+      "id": "upper_arm_r",
+      "bone": "upper_arm_r",
+      "z": 6,
+      "attachments": {
+        "default": {
+          "src": "layers/upper_arm_r.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "upper_arm_right"
+    },
+    {
+      "id": "forearm_r",
+      "bone": "forearm_r",
+      "z": 7,
+      "attachments": {
+        "default": {
+          "src": "layers/forearm_r.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "forearm_right"
+    },
+    {
+      "id": "hand_r",
+      "bone": "hand_r",
+      "z": 8,
+      "attachments": {
+        "open": {
+          "src": "layers/hand_r_open.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "point": {
+          "src": "layers/hand_r_point.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "fist": {
+          "src": "layers/hand_r_fist.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "open",
+      "role": "hand_right"
+    },
+    {
+      "id": "head",
+      "bone": "head",
+      "z": 10,
+      "attachments": {
+        "default": {
+          "src": "layers/head.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "head"
+    },
+    {
+      "id": "mouth",
+      "bone": "head",
+      "z": 11,
+      "attachments": {
+        "rest": {
+          "src": "layers/mouth_rest.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "smile": {
+          "src": "layers/mouth_smile.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "open": {
+          "src": "layers/mouth_open.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "sad": {
+          "src": "layers/mouth_sad.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "AI": {
+          "src": "layers/mouth_AI.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "E": {
+          "src": "layers/mouth_E.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "O": {
+          "src": "layers/mouth_O.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "U": {
+          "src": "layers/mouth_U.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "MBP": {
+          "src": "layers/mouth_MBP.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "FV": {
+          "src": "layers/mouth_FV.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        },
+        "L": {
+          "src": "layers/mouth_L.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "smile",
+      "role": "mouth"
+    },
+    {
+      "id": "eye_white_r",
+      "bone": "eye_r",
+      "z": 12,
+      "attachments": {
+        "default": {
+          "src": "layers/eye_white_r.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "eye_right"
+    },
+    {
+      "id": "eye_white_l",
+      "bone": "eye_l",
+      "z": 12.1,
+      "attachments": {
+        "default": {
+          "src": "layers/eye_white_l.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "eye_left"
+    },
+    {
+      "id": "pupil_r",
+      "bone": "pupil_r",
+      "z": 13,
+      "attachments": {
+        "default": {
+          "src": "layers/pupil_r.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "pupil_right"
+    },
+    {
+      "id": "pupil_l",
+      "bone": "pupil_l",
+      "z": 13.1,
+      "attachments": {
+        "default": {
+          "src": "layers/pupil_l.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "pupil_left"
+    },
+    {
+      "id": "eyelid_r",
+      "bone": "eye_r",
+      "z": 14,
+      "attachments": {
+        "default": {
+          "src": "layers/eyelid_r.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "eyelid_right"
+    },
+    {
+      "id": "eyelid_l",
+      "bone": "eye_l",
+      "z": 14.1,
+      "attachments": {
+        "default": {
+          "src": "layers/eyelid_l.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "eyelid_left"
+    },
+    {
+      "id": "glasses",
+      "bone": "head",
+      "z": 15,
+      "attachments": {
+        "default": {
+          "src": "layers/glasses.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "glasses"
+    },
+    {
+      "id": "hair_front",
+      "bone": "hair",
+      "z": 16,
+      "attachments": {
+        "default": {
+          "src": "layers/hair_front.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "hair_front"
+    },
+    {
+      "id": "brow_r",
+      "bone": "brow_r",
+      "z": 17,
+      "attachments": {
+        "default": {
+          "src": "layers/brow_r.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "eyebrow_right"
+    },
+    {
+      "id": "brow_l",
+      "bone": "brow_l",
+      "z": 17.1,
+      "attachments": {
+        "default": {
+          "src": "layers/brow_l.svg",
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 520
+        }
+      },
+      "defaultAttachment": "default",
+      "role": "eyebrow_left"
+    }
+  ],
+  "provenance": {
+    "importedAt": "2026-12-07T00:08:26.841Z",
+    "layerSource": "manual-vector",
+    "note": "Hand-authored SVG stand-in drawn from the written mascot description; replace with separated layers of the real reference art."
+  },
+  "clips": {
+    "Blink": {
+      "name": "Blink",
+      "duration": 0.18,
+      "loop": false,
+      "additive": true,
+      "bones": {
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1,
+              "ease": "easeIn"
+            },
+            {
+              "t": 0.072,
+              "v": 0.08,
+              "ease": "step"
+            },
+            {
+              "t": 0.099,
+              "v": 0.08,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.18,
+              "v": 1
+            }
+          ]
+        },
+        "brow_l": {
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.081,
+              "v": 1.5
+            },
+            {
+              "t": 0.18,
+              "v": 0
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1,
+              "ease": "easeIn"
+            },
+            {
+              "t": 0.072,
+              "v": 0.08,
+              "ease": "step"
+            },
+            {
+              "t": 0.099,
+              "v": 0.08,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.18,
+              "v": 1
+            }
+          ]
+        },
+        "brow_r": {
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.081,
+              "v": 1.5
+            },
+            {
+              "t": 0.18,
+              "v": 0
+            }
+          ]
+        }
+      },
+      "slots": {},
+      "events": [],
+      "meta": {
+        "generator": "blink",
+        "params": {
+          "duration": 0.18
+        }
+      }
+    },
+    "Breathing": {
+      "name": "Breathing",
+      "duration": 3.6,
+      "loop": true,
+      "additive": true,
+      "bones": {
+        "torso": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.62,
+              "v": 1.015,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.6,
+              "v": 1
+            }
+          ]
+        },
+        "neck": {
+          "y": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.62,
+              "v": -1,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.6,
+              "v": 0
+            }
+          ]
+        }
+      },
+      "slots": {},
+      "events": [],
+      "meta": {
+        "generator": "breathing",
+        "params": {}
+      }
+    },
+    "Excited": {
+      "name": "Excited",
+      "duration": 1.9,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "upper_arm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.285,
+              "v": 20.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.584,
+              "v": 132.235,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.884,
+              "v": 117.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.249,
+              "v": 132.235,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.549,
+              "v": 117.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "forearm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.285,
+              "v": 25.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.584,
+              "v": 28.13,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.884,
+              "v": 33.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.249,
+              "v": 28.13,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.549,
+              "v": 33.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "hand_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.285,
+              "v": 11.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.584,
+              "v": 8.909,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.884,
+              "v": 6.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.249,
+              "v": 8.909,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.549,
+              "v": 6.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "upper_arm_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.285,
+              "v": -20.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.584,
+              "v": -132.235,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.884,
+              "v": -117.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.249,
+              "v": -132.235,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.549,
+              "v": -117.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "forearm_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.285,
+              "v": -25.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.584,
+              "v": -28.13,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.884,
+              "v": -33.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.249,
+              "v": -28.13,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.549,
+              "v": -33.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "hand_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.285,
+              "v": -11.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.584,
+              "v": -8.909,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.884,
+              "v": -6.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.249,
+              "v": -8.909,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.549,
+              "v": -6.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "root": {
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.285,
+              "v": 10,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.584,
+              "v": -18,
+              "ease": "easeIn"
+            },
+            {
+              "t": 0.95,
+              "v": 4,
+              "ease": "easeOut"
+            },
+            {
+              "t": 1.249,
+              "v": -18,
+              "ease": "easeIn"
+            },
+            {
+              "t": 1.615,
+              "v": 0,
+              "ease": "easeOut"
+            },
+            {
+              "t": 1.9,
+              "v": 0
+            }
+          ]
+        },
+        "torso": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1
+            },
+            {
+              "t": 0.285,
+              "v": 0.965,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.584,
+              "v": 1.03,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 0.95,
+              "v": 0.985,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.249,
+              "v": 1.03,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.615,
+              "v": 0.985,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.9,
+              "v": 1
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.76,
+              "v": -3
+            },
+            {
+              "t": 1.33,
+              "v": 3
+            },
+            {
+              "t": 1.9,
+              "v": 0
+            }
+          ]
+        }
+      },
+      "slots": {
+        "hand_r": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "open"
+            },
+            {
+              "t": 0.285,
+              "attachment": "fist"
+            },
+            {
+              "t": 1.748,
+              "attachment": "open"
+            }
+          ]
+        },
+        "hand_l": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "open"
+            },
+            {
+              "t": 0.285,
+              "attachment": "fist"
+            },
+            {
+              "t": 1.748,
+              "attachment": "open"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "excited",
+        "params": {
+          "duration": 1.9,
+          "jumps": 2
+        }
+      }
+    },
+    "Expr_confused": {
+      "name": "Expr_confused",
+      "duration": 0,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "brow_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -8
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -6
+            }
+          ]
+        },
+        "brow_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -6
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": 2
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1
+            }
+          ]
+        }
+      },
+      "slots": {
+        "mouth": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "L"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "expression",
+        "params": {
+          "name": "confused"
+        }
+      }
+    },
+    "Expr_curious": {
+      "name": "Expr_curious",
+      "duration": 0,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "brow_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ]
+        },
+        "brow_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 6
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -7
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1.04
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1.04
+            }
+          ]
+        }
+      },
+      "slots": {
+        "mouth": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "smile"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "expression",
+        "params": {
+          "name": "curious"
+        }
+      }
+    },
+    "Expr_excited": {
+      "name": "Expr_excited",
+      "duration": 0,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "brow_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -6
+            }
+          ]
+        },
+        "brow_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -6
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1.05
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1.05
+            }
+          ]
+        }
+      },
+      "slots": {
+        "mouth": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "open"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "expression",
+        "params": {
+          "name": "excited"
+        }
+      }
+    },
+    "Expr_happy": {
+      "name": "Expr_happy",
+      "duration": 0,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "brow_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -3
+            }
+          ]
+        },
+        "brow_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -3
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 0.9
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 0.9
+            }
+          ]
+        }
+      },
+      "slots": {
+        "mouth": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "smile"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "expression",
+        "params": {
+          "name": "happy"
+        }
+      }
+    },
+    "Expr_neutral": {
+      "name": "Expr_neutral",
+      "duration": 0,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "brow_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ]
+        },
+        "brow_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1
+            }
+          ]
+        }
+      },
+      "slots": {
+        "mouth": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "rest"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "expression",
+        "params": {
+          "name": "neutral"
+        }
+      }
+    },
+    "Expr_sad": {
+      "name": "Expr_sad",
+      "duration": 0,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "brow_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -10
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -2
+            }
+          ]
+        },
+        "brow_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 10
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -2
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 0.88
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 0.88
+            }
+          ]
+        }
+      },
+      "slots": {
+        "mouth": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "sad"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "expression",
+        "params": {
+          "name": "sad"
+        }
+      }
+    },
+    "Expr_surprised": {
+      "name": "Expr_surprised",
+      "duration": 0,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "brow_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -9
+            }
+          ]
+        },
+        "brow_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -9
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1.12
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1.12
+            }
+          ]
+        }
+      },
+      "slots": {
+        "mouth": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "O"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "expression",
+        "params": {
+          "name": "surprised"
+        }
+      }
+    },
+    "Expr_thinking": {
+      "name": "Expr_thinking",
+      "duration": 0,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "brow_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -6
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": -5
+            }
+          ]
+        },
+        "brow_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": 2
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 0.95
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 0.95
+            }
+          ]
+        }
+      },
+      "slots": {
+        "mouth": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "MBP"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "expression",
+        "params": {
+          "name": "thinking"
+        }
+      }
+    },
+    "Hide": {
+      "name": "Hide",
+      "duration": 0.8,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "root": {
+          "y": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.16,
+              "v": -10,
+              "ease": "easeIn"
+            },
+            {
+              "t": 0.8,
+              "v": 442
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.24,
+              "v": -5
+            }
+          ]
+        }
+      },
+      "slots": {},
+      "events": [],
+      "meta": {
+        "generator": "hide",
+        "params": {
+          "duration": 0.8,
+          "depth": 442
+        }
+      }
+    },
+    "Idle": {
+      "name": "Idle",
+      "duration": 4,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "torso": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 1.1,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2,
+              "v": -1.1,
+              "ease": "sineInOut"
+            }
+          ],
+          "scaleY": [
+            {
+              "t": 0.4,
+              "v": 1.012,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.4,
+              "v": 0.988,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0.6,
+              "v": 1.4,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.6,
+              "v": -1.4,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "root": {
+          "y": [
+            {
+              "t": 1.4,
+              "v": 1.2,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.4,
+              "v": -1.2,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "upper_arm_r": {
+          "rotation": [
+            {
+              "t": 1,
+              "v": 1.5,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3,
+              "v": -1.5,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "forearm_r": {
+          "rotation": [
+            {
+              "t": 1.4,
+              "v": 1.2,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.4,
+              "v": -1.2,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "upper_arm_l": {
+          "rotation": [
+            {
+              "t": 1,
+              "v": -1.5,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3,
+              "v": 1.5,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "forearm_l": {
+          "rotation": [
+            {
+              "t": 1.4,
+              "v": -1.2,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.4,
+              "v": 1.2,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "pupil_l": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 2.2,
+              "v": 0,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 2.48,
+              "v": 2.5,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 3.4,
+              "v": 2.5,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 4,
+              "v": 0
+            }
+          ]
+        },
+        "pupil_r": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 2.2,
+              "v": 0,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 2.48,
+              "v": 2.5,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 3.4,
+              "v": 2.5,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 4,
+              "v": 0
+            }
+          ]
+        }
+      },
+      "slots": {},
+      "events": [],
+      "meta": {
+        "generator": "idle",
+        "params": {
+          "duration": 4,
+          "intensity": 1
+        }
+      }
+    },
+    "LookLeft": {
+      "name": "LookLeft",
+      "duration": 0.6,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.6,
+              "v": -6,
+              "ease": "backOut"
+            }
+          ]
+        },
+        "torso": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.6,
+              "v": -1.5,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "pupil_l": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.3,
+              "v": -5,
+              "ease": "easeOut"
+            }
+          ]
+        },
+        "pupil_r": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.3,
+              "v": -5,
+              "ease": "easeOut"
+            }
+          ]
+        }
+      },
+      "slots": {},
+      "events": [],
+      "meta": {
+        "generator": "look",
+        "params": {
+          "direction": "left"
+        }
+      }
+    },
+    "LookRight": {
+      "name": "LookRight",
+      "duration": 0.6,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.6,
+              "v": 6,
+              "ease": "backOut"
+            }
+          ]
+        },
+        "torso": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.6,
+              "v": 1.5,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "pupil_l": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.3,
+              "v": 5,
+              "ease": "easeOut"
+            }
+          ]
+        },
+        "pupil_r": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.3,
+              "v": 5,
+              "ease": "easeOut"
+            }
+          ]
+        }
+      },
+      "slots": {},
+      "events": [],
+      "meta": {
+        "generator": "look",
+        "params": {
+          "direction": "right"
+        }
+      }
+    },
+    "PeekOut": {
+      "name": "PeekOut",
+      "duration": 1.7,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "root": {
+          "y": [
+            {
+              "t": 0,
+              "v": 416,
+              "ease": "easeOut"
+            },
+            {
+              "t": 1.105,
+              "v": -12,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.445,
+              "v": 3,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -8,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.765,
+              "v": 5,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.275,
+              "v": -2,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        },
+        "torso": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 4,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.02,
+              "v": -2,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        },
+        "upper_arm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 147.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.765,
+              "v": 102.235,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.445,
+              "v": 0,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        },
+        "forearm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 26.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.765,
+              "v": 58.13,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.445,
+              "v": 0,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        },
+        "hand_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 5.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.765,
+              "v": 8.909,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.445,
+              "v": 0,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        },
+        "upper_arm_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -147.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.765,
+              "v": -102.235,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.445,
+              "v": 0,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        },
+        "forearm_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -26.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.765,
+              "v": -58.13,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.445,
+              "v": 0,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        },
+        "hand_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -5.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.765,
+              "v": -8.909,
+              "ease": "easeInOut"
+            },
+            {
+              "t": 1.445,
+              "v": 0,
+              "ease": "backOut"
+            },
+            {
+              "t": 1.7,
+              "v": 0
+            }
+          ]
+        }
+      },
+      "slots": {
+        "hand_r": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "open"
+            }
+          ]
+        },
+        "hand_l": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "open"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "t": 1.105,
+          "name": "emerged"
+        }
+      ],
+      "meta": {
+        "generator": "peekOut",
+        "params": {
+          "duration": 1.7,
+          "depth": 416
+        }
+      }
+    },
+    "PointDown": {
+      "name": "PointDown",
+      "duration": 0.9,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "upper_arm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.18,
+              "v": 6,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.675,
+              "v": 35.235,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 35.235
+            }
+          ]
+        },
+        "forearm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.18,
+              "v": 6,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.675,
+              "v": 17.13,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 17.13
+            }
+          ]
+        },
+        "hand_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.18,
+              "v": 1.909,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.675,
+              "v": 3.909,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 3.909
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.675,
+              "v": -4,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "torso": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.675,
+              "v": -1.5,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "pupil_l": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.54,
+              "v": -3
+            }
+          ]
+        },
+        "pupil_r": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.54,
+              "v": -3
+            }
+          ]
+        }
+      },
+      "slots": {
+        "hand_r": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "open"
+            },
+            {
+              "t": 0.36,
+              "attachment": "point"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "point",
+        "params": {
+          "direction": "down",
+          "side": "r",
+          "name": "PointDown"
+        }
+      }
+    },
+    "PointHold": {
+      "name": "PointHold",
+      "duration": 3.2,
+      "loop": true,
+      "additive": false,
+      "bones": {
+        "upper_arm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 35.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.96,
+              "v": 36.835,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.6,
+              "v": 35.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.4,
+              "v": 34.275,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.2,
+              "v": 35.235
+            }
+          ]
+        },
+        "forearm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 17.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.96,
+              "v": 17.93,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.6,
+              "v": 17.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.4,
+              "v": 16.65,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.2,
+              "v": 17.13
+            }
+          ]
+        },
+        "hand_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 3.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.96,
+              "v": 6.509,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.6,
+              "v": 3.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.4,
+              "v": 2.349,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.2,
+              "v": 3.909
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": -4
+            },
+            {
+              "t": 1.6,
+              "v": -5.5,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.2,
+              "v": -4
+            }
+          ]
+        }
+      },
+      "slots": {
+        "hand_r": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "point"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "point",
+        "params": {
+          "direction": "down",
+          "mode": "hold",
+          "side": "r",
+          "name": "PointHold"
+        }
+      }
+    },
+    "PointWobble": {
+      "name": "PointWobble",
+      "duration": 5,
+      "loop": true,
+      "additive": true,
+      "bones": {
+        "upper_arm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.75,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.25,
+              "v": 2.5,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.75,
+              "v": -1,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 4.25,
+              "v": 0,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "forearm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.75,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.25,
+              "v": 4,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.75,
+              "v": -1.5,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 4.25,
+              "v": 0,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "hand_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.75,
+              "v": 0,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.25,
+              "v": -8,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 3.75,
+              "v": 6,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 4.25,
+              "v": 0,
+              "ease": "sineInOut"
+            }
+          ]
+        }
+      },
+      "slots": {},
+      "events": [],
+      "meta": {
+        "generator": "gestureWobble",
+        "params": {}
+      }
+    },
+    "Surprised": {
+      "name": "Surprised",
+      "duration": 0.9,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "root": {
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.225,
+              "v": -10,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.9,
+              "v": 0,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.225,
+              "v": -3,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.9,
+              "v": 0
+            }
+          ]
+        },
+        "eye_l": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1
+            },
+            {
+              "t": 0.225,
+              "v": 1.15,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.9,
+              "v": 1.08
+            }
+          ]
+        },
+        "eye_r": {
+          "scaleY": [
+            {
+              "t": 0,
+              "v": 1
+            },
+            {
+              "t": 0.225,
+              "v": 1.15,
+              "ease": "easeOut"
+            },
+            {
+              "t": 0.9,
+              "v": 1.08
+            }
+          ]
+        },
+        "upper_arm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.27,
+              "v": 22.235,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "forearm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.27,
+              "v": 33.13,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "hand_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.27,
+              "v": 11.909,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "upper_arm_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.27,
+              "v": -22.235,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "forearm_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.27,
+              "v": -33.13,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        },
+        "hand_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.27,
+              "v": -11.909,
+              "ease": "backOut"
+            },
+            {
+              "t": 0.9,
+              "v": 0,
+              "ease": "easeInOut"
+            }
+          ]
+        }
+      },
+      "slots": {},
+      "events": [],
+      "meta": {
+        "generator": "surprised",
+        "params": {}
+      }
+    },
+    "Thinking": {
+      "name": "Thinking",
+      "duration": 1,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "upper_arm_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.7,
+              "v": -22.235,
+              "ease": "backOut"
+            },
+            {
+              "t": 1,
+              "v": -22.235
+            }
+          ]
+        },
+        "forearm_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.7,
+              "v": -118.13,
+              "ease": "backOut"
+            },
+            {
+              "t": 1,
+              "v": -118.13
+            }
+          ]
+        },
+        "hand_l": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.7,
+              "v": -26.909,
+              "ease": "backOut"
+            },
+            {
+              "t": 1,
+              "v": -26.909
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.7,
+              "v": -5,
+              "ease": "sineInOut"
+            }
+          ]
+        },
+        "pupil_l": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.6,
+              "v": -3
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.6,
+              "v": -3
+            }
+          ]
+        },
+        "pupil_r": {
+          "x": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.6,
+              "v": -3
+            }
+          ],
+          "y": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.6,
+              "v": -3
+            }
+          ]
+        }
+      },
+      "slots": {
+        "hand_l": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "open"
+            },
+            {
+              "t": 0.4,
+              "attachment": "fist"
+            }
+          ]
+        }
+      },
+      "events": [],
+      "meta": {
+        "generator": "thinking",
+        "params": {}
+      }
+    },
+    "WaveHello": {
+      "name": "WaveHello",
+      "duration": 2.1,
+      "loop": false,
+      "additive": false,
+      "bones": {
+        "upper_arm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.21,
+              "v": -10,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.756,
+              "v": 114.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.845,
+              "v": 114.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.024,
+              "v": 114.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.202,
+              "v": 114.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.381,
+              "v": 114.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.47,
+              "v": 114.235,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.1,
+              "v": 0
+            }
+          ]
+        },
+        "forearm_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.21,
+              "v": 6,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.756,
+              "v": 53.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.845,
+              "v": 33.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.024,
+              "v": 67.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.202,
+              "v": 33.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.381,
+              "v": 67.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.47,
+              "v": 53.13,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.1,
+              "v": 0
+            }
+          ]
+        },
+        "hand_r": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.21,
+              "v": 1.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.756,
+              "v": 5.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 0.845,
+              "v": -2.091,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.024,
+              "v": 15.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.202,
+              "v": -2.091,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.381,
+              "v": 15.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.47,
+              "v": 5.909,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.1,
+              "v": 0
+            }
+          ]
+        },
+        "head": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.756,
+              "v": -4,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 1.47,
+              "v": -3
+            },
+            {
+              "t": 2.1,
+              "v": 0
+            }
+          ]
+        },
+        "torso": {
+          "rotation": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 0.21,
+              "v": -1
+            },
+            {
+              "t": 0.756,
+              "v": 2,
+              "ease": "sineInOut"
+            },
+            {
+              "t": 2.1,
+              "v": 0
+            }
+          ]
+        }
+      },
+      "slots": {
+        "hand_r": {
+          "attachment": [
+            {
+              "t": 0,
+              "attachment": "open"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "t": 0.756,
+          "name": "raised"
+        }
+      ],
+      "meta": {
+        "generator": "wave",
+        "params": {
+          "duration": 2.1,
+          "side": "r",
+          "waves": 2,
+          "amplitude": 20
+        }
+      }
+    }
+  }
+}

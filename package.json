@@ -1,0 +1,47 @@
+{
+  "name": "animatic-mcp",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local-first MCP server for interactive 2D character animation",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "examples/albert-showcase"
+  ],
+  "scripts": {
+    "build:albert": "tsx examples/albert/build-albert.ts",
+    "mcp": "tsx apps/mcp-server/src/index.ts",
+    "showcase": "npm run dev -w albert-showcase",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:all": "npm run typecheck && npm test && npm run test:e2e"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/albertshkhyan/animatic-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "2d-animation",
+    "skeletal-animation",
+    "rigging",
+    "react",
+    "svg",
+    "model-context-protocol"
+  ]
+}

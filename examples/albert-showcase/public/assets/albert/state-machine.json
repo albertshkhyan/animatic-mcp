@@ -1,0 +1,199 @@
+{
+  "format": "animatic.state-machine/1",
+  "id": "mascot",
+  "initial": "Hidden",
+  "states": {
+    "Hidden": {
+      "clip": null,
+      "additive": null,
+      "dialogue": "clear",
+      "visible": false,
+      "transitions": [
+        {
+          "event": "ON_TIMEOUT",
+          "target": "BreakingScreen",
+          "after": 700
+        }
+      ]
+    },
+    "BreakingScreen": {
+      "effect": "screenBreak",
+      "visible": false,
+      "interruptible": false,
+      "transitions": [
+        {
+          "event": "ON_EFFECT_END",
+          "target": "Emerging"
+        }
+      ]
+    },
+    "Emerging": {
+      "clip": "PeekOut",
+      "expression": "happy",
+      "visible": true,
+      "interruptible": false,
+      "transitions": [
+        {
+          "event": "ON_ANIMATION_END",
+          "target": "Greeting"
+        }
+      ]
+    },
+    "Greeting": {
+      "clip": "WaveHello",
+      "expression": "happy",
+      "dialogue": "greet",
+      "transitions": [
+        {
+          "event": "ON_DIALOGUE_END",
+          "target": "Pointing"
+        }
+      ]
+    },
+    "Pointing": {
+      "clip": "PointDown",
+      "hold": true,
+      "pointAt": "dialogue-link",
+      "mix": 0.35,
+      "expression": "curious",
+      "dialogue": "cta",
+      "transitions": [
+        {
+          "event": "ON_ANIMATION_END",
+          "target": "WaitingForInteraction"
+        },
+        {
+          "event": "ON_LINK",
+          "target": "Reacting",
+          "link": "portfolio"
+        },
+        {
+          "event": "ON_CLICK",
+          "target": "Reacting"
+        }
+      ]
+    },
+    "WaitingForInteraction": {
+      "additive": "PointWobble",
+      "transitions": [
+        {
+          "event": "ON_LINK",
+          "target": "Reacting",
+          "link": "portfolio"
+        },
+        {
+          "event": "ON_CLICK",
+          "target": "Reacting"
+        }
+      ]
+    },
+    "Reacting": {
+      "clip": "Excited",
+      "additive": null,
+      "expression": "excited",
+      "dialogue": "react",
+      "emit": [
+        "portfolio:reveal"
+      ],
+      "interruptible": false,
+      "transitions": [
+        {
+          "event": "ON_DIALOGUE_END",
+          "target": "Idle"
+        }
+      ]
+    },
+    "Idle": {
+      "clip": null,
+      "additive": null,
+      "expression": "happy",
+      "dialogue": "clear",
+      "transitions": [
+        {
+          "event": "ON_CLICK",
+          "target": "Greeting"
+        }
+      ]
+    },
+    "Hiding": {
+      "clip": "Hide",
+      "hold": true,
+      "additive": null,
+      "dialogue": "clear",
+      "interruptible": false,
+      "transitions": [
+        {
+          "event": "ON_ANIMATION_END",
+          "target": "Dismissed"
+        }
+      ]
+    },
+    "Dismissed": {
+      "visible": false,
+      "transitions": []
+    }
+  },
+  "global": [
+    {
+      "event": "ON_DISMISS",
+      "target": "Hiding"
+    },
+    {
+      "event": "REPLAY",
+      "target": "Hidden"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "greet",
+      "text": "Hey! My name is Albert.",
+      "expression": "happy",
+      "duration": 1500
+    },
+    {
+      "id": "cta",
+      "text": "Curious? Click here!",
+      "links": [
+        {
+          "id": "portfolio",
+          "text": "Click here!"
+        }
+      ],
+      "expression": "curious",
+      "waitForInteraction": true
+    },
+    {
+      "id": "react",
+      "text": "Awesome! Let me show you my projects.",
+      "expression": "excited",
+      "duration": 1700
+    }
+  ],
+  "context": {},
+  "stage": {
+    "width": 760,
+    "height": 600,
+    "character": {
+      "x": 328,
+      "y": 40,
+      "scale": 1
+    },
+    "hole": {
+      "center": [
+        528,
+        471.59999999999997
+      ],
+      "holeRadius": 176,
+      "crackRadius": 320,
+      "seed": 7,
+      "rays": 12,
+      "aspect": 0.78
+    },
+    "clipAboveY": 471.59999999999997,
+    "bubble": {
+      "x": 0,
+      "y": 227.2,
+      "width": 250
+    }
+  }
+}

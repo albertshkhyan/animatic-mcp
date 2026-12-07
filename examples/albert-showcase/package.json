@@ -1,0 +1,4 @@
+{ "name": "albert-showcase", "private": true, "version": "0.1.0", "type": "module",
+  "scripts": { "dev": "vite --port 5199", "build": "vite build", "preview": "vite preview --port 5199" },
+  "dependencies": { "@animatic/react": "0.1.0", "react": "^19.3.1", "react-dom": "^19.3.1" },
+  "devDependencies": { "@vitejs/plugin-react": "^6.3.1", "vite": "^8.4.1" } }
